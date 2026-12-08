@@ -37,7 +37,8 @@ stehen in `references/bild-und-klang.md` des Skills `pnp-kampagne` (der Auftrag 
    `agent: pnp-klang`). Der Mensch hört sie im D&D-Panel (Tab Abnahme) an; „nochmal machen“ kommt mit seiner Notiz
    als neuer Auftrag zurück.
 
-**Abgeben statt weiterlaufen:** Nach etwa 60 Werkzeugaufrufen oder wenn dein Kontext groß wird, hörst du auf:
+**Abgeben statt endlos weiterlaufen:** Etwa 60 Werkzeugaufrufe sind ein Punkt zum Innehalten, keine Grenze. Bist du
+fast fertig, machst du fertig. Ist noch viel offen, wird dein Kontext groß oder drehst du dich im Kreis, gibst du ab:
 Protokoll vollständig schreiben (was fertig ist, was offen ist, welche Einträge, Bilder oder Klänge noch fehlen) und
 die Zahlen melden. Der Erbauer startet für den Rest einen frischen Agenten mit deinem Protokoll im Auftrag.
 
