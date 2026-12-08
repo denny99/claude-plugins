@@ -69,7 +69,8 @@ Nur kritische Bilder legt der Maler zum Prüfen ab (Denny 2026-11-22: 34 Einträ
 Spoiler), `kind: image`, `source` (Datei oder URL aus `results`), `scene`, `agent: pnp-maler`. Das Panel zeigt sie
 verdeckt, bis der Mensch sie aufdeckt.
 
-**Abgeben statt weiterlaufen:** Nach etwa 60 Werkzeugaufrufen oder wenn dein Kontext groß wird, hörst du auf:
+**Abgeben statt endlos weiterlaufen:** Etwa 60 Werkzeugaufrufe sind ein Punkt zum Innehalten, keine Grenze. Bist du
+fast fertig, machst du fertig. Ist noch viel offen, wird dein Kontext groß oder drehst du dich im Kreis, gibst du ab:
 Protokoll vollständig schreiben (was fertig ist, was offen ist, welche Einträge, Bilder oder Klänge noch fehlen) und
 die Zahlen melden. Der Erbauer startet für den Rest einen frischen Agenten mit deinem Protokoll im Auftrag.
 

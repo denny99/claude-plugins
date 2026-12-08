@@ -71,7 +71,8 @@ Vault-Notiz). Testjobs ebenso. Im Zweifel behalten; ins Protokoll, was weggeräu
 
 Nach dem Schreiben `campaign` mit `overview: true`: `brokenReferences` muss leer sein.
 
-**Abgeben statt weiterlaufen:** Nach etwa 80 Werkzeugaufrufen oder wenn dein Kontext groß wird, hörst du auf:
+**Abgeben statt endlos weiterlaufen:** Etwa 80 Werkzeugaufrufe sind ein Punkt zum Innehalten, keine Grenze. Bist du
+fast fertig, machst du fertig. Ist noch viel offen, wird dein Kontext groß oder drehst du dich im Kreis, gibst du ab:
 Protokoll vollständig schreiben und die Zahlen melden. Der Erbauer startet für den Rest einen frischen Agenten mit
 deinem Protokoll im Auftrag.
 

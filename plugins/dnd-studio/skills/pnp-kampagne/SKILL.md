@@ -221,8 +221,9 @@ Bilder prüfen und eine Stunde Ausbau kosteten einmal rund 3 Millionen Tokens. D
   ids`). Ein Feld neben der Liste gilt für jeden Eintrag; ein Fehler hält den Rest nicht auf (`failed`, je Eintrag
   `error`). Job-Werkzeuge geben alle `job_ids` zurück: die in einem `jobs watch` abwarten. Braucht ein Aufruf länger
   als 25 s zum Vorbereiten, kommt statt der Jobs eine Aufruf-ID (`call-…`): sie steht für alle seine Jobs.
-- **Lange Agenten geben ab:** Die Bau-Agenten hören nach etwa 60 Werkzeugaufrufen oder bei großem Kontext auf,
-  schreiben ihr Protokoll vollständig (fertig, offen, welche Einträge) und melden die Zahlen. Den Rest bekommt ein
+- **Lange Agenten geben ab:** Für die Bau-Agenten sind etwa 60 Werkzeugaufrufe ein Punkt zum Innehalten, keine Grenze:
+  Wer fast fertig ist, macht fertig. Wer noch viel offen hat, einen großen Kontext hat oder sich im Kreis dreht,
+  schreibt sein Protokoll vollständig (fertig, offen, welche Einträge) und meldet die Zahlen. Den Rest bekommt ein
   frischer Agent mit dem Protokoll im Auftrag, nicht derselbe zurück (sein ganzer Kontext würde bei jedem Schritt neu
   gelesen).
 - Mechanische Arbeit (aufräumen, zählen) auf einem kleinen Modell. Prüfen nur, was sich geändert hat; ab Runde 2 nur
