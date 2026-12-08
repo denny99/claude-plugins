@@ -1,3 +1,9 @@
+## [dnd-studio-v1.3.0](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.2.0...dnd-studio-v1.3.0) (2026-12-08)
+
+### Improvements
+
+* **dnd-studio:** the build agents' call count is a point to take stock, not a stop ([b5aaa35](https://github.com/denny99/claude-plugins/commit/b5aaa357bef2063415b190f4ce641810bec61cff))
+
 ## [dnd-studio-v1.2.0](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.1.3...dnd-studio-v1.2.0) (2026-12-08)
 
 ### Improvements
