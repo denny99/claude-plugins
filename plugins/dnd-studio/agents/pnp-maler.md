@@ -34,7 +34,7 @@ sich die Zahl, meldest du sie neu. Sonst nichts melden.
    hineinsetzen, Licht, Blickwinkel, ein Detail ändern. Personen aus Fotos, Pose, Referenzen und Kartenkacheln gehen mit
    Krea nicht.
 2. **Gebündelt malen, gebündelt warten:** `paint_campaign` mit `items` (`[{kind, name}, …]`, Arten gemischt, ein Aufruf für den ganzen Stapel); für neue
-   Motive vorher `options set createWith: "krea-2"`, nach dem Lauf wieder `""` (sonst verweigern `paint_player` und
+   Motive vorher `options set createWith: "krea-2"`, nach dem Lauf wieder `""` (sonst verweigert
    `paint_map`). Dann
    `jobs watch` mit `background: false` (alle IDs auf einmal) und den Befehl, den es zurückgibt, mit Bash im Vordergrund laufen lassen: er endet, wenn alle fertig sind (bis 9 min), ein Aufruf statt eines `jobs wait` alle 50 s; zwischen den Wartezeiten nichts anderes lesen. Jede Runde schickt deinen ganzen
    Kontext neu.

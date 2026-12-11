@@ -40,7 +40,7 @@ Bilder belegen die GPU minutenlang: erst wenn der Text steht, gebündelt malen u
   Krea-Bild zeigt sonst fremde Gesichter (Kreide und Eisen, 2026-11-25).
   Krea sieht keine Bilder: kein `person`, keine Helden mit Foto in der Idee, keine `references`, keine `pose`; NSCs nur
   über ihr Aussehen in Worten. Für viele solche Bilder (`paint_campaign`) `options set createWith: "krea-2"`, danach
-  wieder `""`: Solange es an ist, verweigern `paint_player` und `paint_map`. Fehlt Krea, meldet der Aufruf „models
+  wieder `""`: Solange es an ist, verweigert `paint_map`. Fehlt Krea, meldet der Aufruf „models
   missing“ (`models install missing: true`, ~13 GB).
 - **Bekannte Orte bleiben wiedererkennbar:** Hat ein Ort schon ein Bild (Ort oder Szene, auch aus einem früheren
   Kapitel), entsteht jedes neue Bild von ihm als Edit mit diesem Bild als Basis (`picture` mit dem alten Bild, FLUX
