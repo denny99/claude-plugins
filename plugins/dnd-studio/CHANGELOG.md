@@ -1,3 +1,9 @@
+## [dnd-studio-v1.3.1](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.0...dnd-studio-v1.3.1) (2026-12-11)
+
+### Bug Fixes
+
+* **dnd-studio:** pictures choose their model with picture's model and options createWith (D&D Studio 4.33 model registry) ([fd1aa0f](https://github.com/denny99/claude-plugins/commit/fd1aa0fa778ea08064981ae33f78e1e7dfd450ae))
+
 ## [dnd-studio-v1.3.0](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.2.0...dnd-studio-v1.3.0) (2026-12-08)
 
 ### Improvements
