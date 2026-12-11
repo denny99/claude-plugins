@@ -185,7 +185,7 @@ Tempo heißt schnell antworten, nicht die Geschichte vorspulen.
   zuerst aus dem Vorrat des Leitfadens. Den Kanon (`campaign only: ["canon"]`) liest du vor jedem Szenenwechsel und nach jeder
   Pause.
 - **Im Hintergrund nachziehen:** Neuer Ort, NPC ohne Bild, eine Szene, die es nicht gibt: Bild (`picture`; neues
-  Motiv mit Krea 2, `advanced_create: true`, ohne Basis; ein bekannter Ort als Edit seines Bildes) oder Zeilen
+  Motiv mit Krea 2, `model: "krea-2"`, ohne Basis; ein bekannter Ort als Edit seines Bildes) oder Zeilen
   (`say_line prepare`) gleich anstoßen, solange am Tisch etwas läuft. Ein Bildjob nach dem anderen, kein Clip, kein 3D,
   kein `set_pause` dafür; die Stimme geht auf der Grafikkarte vor.
 - **Helfer, die nie bremsen:** Direkt bevor du den Wächter startest, im Hintergrund (Agent-Tool):

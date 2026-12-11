@@ -50,8 +50,9 @@ alle, die Gegner zu Kampfbeginn) in einem Aufruf mit `entries`.
 
 ## Am Tisch nachmalen
 
-- Neues Motiv mit Krea 2 (`picture` ohne Basis, `advanced_create: true`); Klein mit Basis erst danach und nur für
-  Helden, Licht, Blickwinkel oder ein Detail; ein bekannter Ort als Edit seines Bildes.
+- Neues Motiv mit Krea 2 (`picture` ohne Basis, `model: "krea-2"` oder ein Krea-Modell aus `settings models_list`);
+  Klein mit Basis erst danach und nur für Helden, Licht, Blickwinkel oder ein Detail; ein bekannter Ort als Edit seines
+  Bildes.
 - Bildjobs kehren sofort mit ihrer Job-ID zurück; fertig mit `jobs wait` (kurze Wartezeit), ein Clip oder 3D mit
   `jobs watch` im Hintergrund. Solange eine Zeile gestreamt wird, hält das Studio Bildjobs zwischen zwei Schritten an:
   Du musst das Timing nicht abpassen, das Bild dauert nur länger.
