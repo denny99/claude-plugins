@@ -1,3 +1,9 @@
+## [dnd-studio-v1.3.2](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.1...dnd-studio-v1.3.2) (2026-12-11)
+
+### Bug Fixes
+
+* **dnd-studio:** with createWith set only paint_map refuses; players paint through the Studio's model registry ([99a14cf](https://github.com/denny99/claude-plugins/commit/99a14cf56c0fda3a97c8e0eef0c9c29610cac352))
+
 ## [dnd-studio-v1.3.1](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.0...dnd-studio-v1.3.1) (2026-12-11)
 
 ### Bug Fixes
