@@ -14,6 +14,11 @@
       "name": "unity",
       "source": "./plugins/unity",
       "description": "Unity for any project on macOS and Windows: compile gate after C# edits, editor console, EditMode/PlayMode tests, Play/Stop and Game view screenshots via a file-queue editor bridge, batchmode jobs when no editor holds the project."
+    },
+    {
+      "name": "claudecode-bridge",
+      "source": "./plugins/claudecode-bridge",
+      "description": "Claude Code sessions as Matrix chats through the mautrix-claudecode bridge: prompts, answers and one line per tool call go to the chat, replies there come back as prompts."
     }
   ]
 }
