@@ -121,23 +121,28 @@ export async function noteStudioStatus(
     return {
       versionAtStart: start,
       versionNow: v,
-      stale:
-        v !== start
-          ? `Studio ${start} → ${v}: ${STALE_TEXT}`
-          : s.stale.startsWith("Studio ")
-            ? ""
-            : s.stale,
+      // the same version: the schemas Claude holds are the Studio's (a refusal alone never meant stale, see noteStale)
+      stale: v !== start ? `Studio ${start} → ${v}: ${STALE_TEXT}` : "",
     };
   });
 }
 
-/** A Studio answer that refuses arguments of Claude's cached schema. */
+/**
+ * A Studio answer that refuses an argument, after the Studio's version changed this evening: then Claude's cached
+ * schema may offer what the new Studio no longer takes. With the same version the Studio's tool list and its check
+ * agree (dnd-character-creator tests/mcp_schema_args.test.js), so a refusal is Claude's own wrong name ("picture has
+ * no prompt", "profile use has no id") and the error already says what the tool takes: no stale warning, no "restart
+ * Claude" (Denny 2026-12-17: the warning sent him looking for an update that did not exist).
+ */
 export async function noteStale(
   $: EngineInterface,
   text: string,
 ): Promise<boolean> {
   const why = staleSchemaOf(text);
   if (!why) return false;
+  const s = await readEvening($);
+  if (!s.versionAtStart || !s.versionNow || s.versionAtStart === s.versionNow)
+    return false;
   await patchEvening($, () => ({ stale: `${why}: ${STALE_TEXT}` }));
   return true;
 }

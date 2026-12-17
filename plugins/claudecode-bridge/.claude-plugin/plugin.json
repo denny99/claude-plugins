@@ -1,0 +1,40 @@
+{
+  "name": "claudecode-bridge",
+  "description": "Mirrors each Claude Code session into a Matrix chat through the mautrix-claudecode bridge (prompts, Claude's text answers, one line per tool call) and submits replies from that chat back into the session.",
+  "author": {
+    "name": "denny99"
+  },
+  "keywords": [
+    "matrix",
+    "messenger",
+    "bridge",
+    "mod"
+  ],
+  "userConfig": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Spiegeln an",
+      "description": "Mirror this machine's Claude Code sessions to Matrix and take replies from there.",
+      "default": true
+    },
+    "bridgeUrl": {
+      "type": "string",
+      "title": "Bridge-Adresse",
+      "description": "Base URL of the bridge's mod API, e.g. http://<server-LAN-IP>:29343. Empty: the mod does nothing.",
+      "default": ""
+    },
+    "token": {
+      "type": "string",
+      "title": "API-Token",
+      "description": "Shared token from the bridge's api-token file (written by its setup.sh). Kept in secure storage, never in a file of this repository.",
+      "sensitive": true,
+      "default": ""
+    },
+    "mirrorTools": {
+      "type": "boolean",
+      "title": "Werkzeugaufrufe zeigen",
+      "description": "Post one compact line per tool call (\"🔧 Bash: flutter test\"); tool output is never sent.",
+      "default": true
+    }
+  }
+}

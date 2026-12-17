@@ -262,7 +262,7 @@ test("the watcher run with Monitor counts as running, and its event ends it", as
   await b.unmount();
 });
 
-test("a changed Studio version or a refused argument warns: MCP schemas stale", async ($, on) => {
+test("a changed Studio version warns: MCP schemas stale; a refused argument only after one", async ($, on) => {
   world(on);
   let status: Record<string, unknown> = STATUS;
   on("tool.call", (_, e) =>
@@ -284,6 +284,17 @@ test("a changed Studio version or a refused argument warns: MCP schemas stale", 
   expect(
     ((first as { context?: string[] }).context ?? []).join(" "),
   ).not.toContain("stale");
+  // the same Studio: a refused argument is Claude's own wrong name, not stale schemas
+  const typo = await $.tool.call({
+    tool: `${PREFIX}say_line`,
+    input: { text: "x", sound_after: 2 },
+  } as never);
+  expect(
+    ((typo as { context?: string[] }).context ?? []).join(" "),
+  ).not.toContain("refused arguments");
+  const calm = await $.ui.mount({ ...band(), surface: "desktop" });
+  expect(await findShown(calm, /Claude neu starten/)).toBeUndefined();
+  await calm.unmount();
   status = { ...STATUS, app_version: "3.21.0" };
   const second = await $.tool.call({
     tool: `${PREFIX}studio_status`,

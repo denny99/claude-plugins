@@ -451,7 +451,7 @@ export function versionOf(status: Obj): string {
   return /^\d+\.\d+/.test(str(status.version)) ? str(status.version) : "";
 }
 
-/** The Studio refusing arguments Claude's cached schema offered ("say_line has no x (it takes: …)") = stale schemas. */
+/** The Studio refusing an argument ("say_line has no x (it takes: …)"); stale schemas only after a version change (noteStale). */
 export function staleSchemaOf(text: string): string {
   const m = /\b(\w+) has no ([\w, ]+) \(it takes:/.exec(text);
   return m ? `${m[1]} refused ${m[2]}` : "";
