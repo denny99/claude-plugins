@@ -19,6 +19,7 @@
     },
     {
       "name": "claudecode-bridge",
+      "version": "1.0.0",
       "source": "./plugins/claudecode-bridge",
       "description": "Claude Code sessions as Matrix chats through the mautrix-claudecode bridge: prompts, answers and one line per tool call go to the chat, replies there come back as prompts."
     }
