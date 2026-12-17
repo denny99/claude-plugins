@@ -1,3 +1,9 @@
+## [dnd-studio-v1.3.3](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.2...dnd-studio-v1.3.3) (2026-12-17)
+
+### Bug Fixes
+
+* **dnd-studio:** a refused argument is no stale schema without a version change ([a105d28](https://github.com/denny99/claude-plugins/commit/a105d2896a6ec5b550f3b0038bd85afe56f8561f))
+
 ## [dnd-studio-v1.3.2](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.1...dnd-studio-v1.3.2) (2026-12-11)
 
 ### Bug Fixes
