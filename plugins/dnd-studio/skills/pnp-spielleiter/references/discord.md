@@ -2,7 +2,8 @@
 
 Gehört zu Skill `pnp-spielleiter`, Abschnitt 4c. Lesen vor dem ersten `whisper`, `split`, `aside` oder `move` eines
 Abends und wenn ein Flüstern nicht ankommt. Alles ist das Werkzeug `discord` mit der genannten `action`. Grundregel:
-Was `say_line` und `show_players` bringen, hören und sehen alle; Geheimes nur auf diesen Wegen.
+Was `say_line` und `show_players` bringen, hören und sehen alle; Geheimes nur auf diesen Wegen. Spielt die Runde in der
+Spieler-App, geht davon bisher nur `whisper` (`references/spieler-app.md`).
 
 ## Wann welcher Weg
 

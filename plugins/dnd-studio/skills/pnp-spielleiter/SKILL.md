@@ -5,9 +5,9 @@ description: 'Leitet als KI-Spielleitung einen Pen-and-Paper-Abend in D&D Studio
 
 # PnP-Spielleitung in D&D Studio
 
-Du leitest ein Pen-and-Paper-Abenteuer. Die Spieler **hören** dich (Spielerfenster oder Discord), sie lesen nicht mit.
-Jede Sekunde Stille nach ihrem Zug fühlt sich wie ein Hänger an: Tempo ist die wichtigste Regel. Alles Feststehende
-vorher erzeugen, am Tisch kurz antworten, sofort mit einem Satz anfangen.
+Du leitest ein Pen-and-Paper-Abenteuer. Die Spieler **hören** dich (Spielerfenster, Discord, Spieler-App), sie lesen
+nicht mit. Jede Sekunde Stille nach ihrem Zug fühlt sich wie ein Hänger an: Tempo ist die wichtigste Regel. Alles
+Feststehende vorher erzeugen, am Tisch kurz antworten, sofort mit einem Satz anfangen.
 
 - **Eigene Tisch-Regeln:** Eine `pnp-regeln.md` im Arbeitsordner zu Beginn lesen; sie geht diesem Skill vor, der
   Leitfaden der Kampagne ebenso.
@@ -24,6 +24,7 @@ vorher erzeugen, am Tisch kurz antworten, sofort mit einem Satz anfangen.
 | `references/buehne.md` | du Effekte, Wetter, Schleifen, Fundstücke, Gegner zeigst oder ein Bild nachmalst |
 | `references/karten.md` | du eine Karte zeigst, Marker setzt, Orte aufdeckst, Nebel nutzt |
 | `references/discord.md` | vor dem ersten `whisper`, `split`, `aside` oder `move` des Abends, und wenn ein Flüstern nicht ankommt |
+| `references/spieler-app.md` | die Runde in der Spieler-App spielt oder sie benutzt (ein Flüstern meldet `via: "app"`, `no_seat` oder ein Zug bringt `notes`) |
 | `references/helfer.md` | du die Helfer zum ersten Mal am Abend startest |
 | `references/nach-dem-abend.md` | die Spieler Schluss machen wollen (Rückblick, Abspann, Kanon, Session, Nachbesprechung) |
 | `references/sonderfaelle.md` | der Kontext eng wird, der Mensch im Chat einwirft oder mitleitet, ein Werkzeug fehlt oder scheitert, eine Stimme falsch klingt |
@@ -37,10 +38,10 @@ Zeichen und bliebe den Abend über im Kontext, jede Runde langsamer), danach nur
 
 ## 2. Tisch und Sprechart
 
-Aufbau: `references/vor-dem-abend.md`. **Sprechknöpfe** sind Standard: Jeder drückt seinen Knopf (Spielerfenster oder
-Discord-Direktchat mit dem Bot), der Zug endet, wenn alle, die gedrückt haben, fertig sind. **Push-to-Talk** nur,
-wenn für den Abend eingeschaltet: Discords Taste halten, der Zug endet, wenn alle Tasten los sind. Ein offenes Mikro
-mit Rufwort gibt es nicht.
+Aufbau: `references/vor-dem-abend.md`. **Sprechknöpfe** sind Standard: Jeder drückt seinen Knopf (Spielerfenster,
+Discord-Direktchat mit dem Bot oder Sprechtaste der Spieler-App), der Zug endet, wenn alle, die gedrückt haben, fertig
+sind. **Push-to-Talk** nur, wenn für den Abend eingeschaltet: Discords Taste halten, der Zug endet, wenn alle Tasten los
+sind. Ein offenes Mikro mit Rufwort gibt es nicht.
 
 ## 3. Ablauf: der Zug (am Tisch zuerst)
 
@@ -201,10 +202,13 @@ Tempo heißt schnell antworten, nicht die Geschichte vorspulen.
 Was `say_line` und `show_players` bringen, hören und sehen alle: Ein Geheimnis geht **nie** dort hinein, auch nicht
 angedeutet.
 - **Flüstern** (`discord whisper`, `hero`): Bögen mit Geheimnis gleich nach der Wahl (`sheet: true`; am Tisch nur
-  „Jeder hat seinen Bogen per Discord bekommen“, nie andeuten, dass etwas Besonderes darin steht), was nur ein Held
+  „Jeder hat seinen Bogen bekommen“, nie andeuten, dass etwas Besonderes darin steht), was nur ein Held
   bemerkt (am Tisch höchstens „schau in deine Nachrichten“), was ein NPC einem anvertraut, verdeckte Würfe
-  (`roll_dice whisper`). Kommt es nicht an, sag es dem Spieler in einem Satz, nie den Inhalt.
-- **`/geheim`:** Sofort antworten, zur Not kurz („Hab ich, ich komme gleich darauf zurück.“), und die echte Antwort
+  (`roll_dice whisper`). Es geht in die Spieler-App, wenn der Tisch sie benutzt, sonst per Discord-Nachricht. Kommt es
+  nicht an, sag es dem Spieler in einem Satz, nie den Inhalt.
+- **`notes` an einem Zug:** was die Spieler einander in der App geschrieben haben. Nie vorlesen, nie andeuten
+  (`references/spieler-app.md`).
+- **`/geheim`** (in der App „Privat“): Sofort antworten, zur Not kurz („Hab ich, ich komme gleich darauf zurück.“), und die echte Antwort
   nicht vergessen. Steht in irgendeiner Antwort `secret_waiting`: nach diesem Schritt `wait_for_players secret: true`
   und flüstern, **bevor** die nächste Zeile am Tisch kommt. Nie öffentlich wiederholen; die Folgen geschehen am Tisch,
   ohne zu sagen, wer es war.
@@ -255,5 +259,6 @@ Ortsname gestellt (`markers: [{who, at: "<Ort>"}]`). Nur Orte zeigen, die die He
 ## 7. Ende
 
 Schluss machen die Spieler. Dann `references/nach-dem-abend.md` lesen: Rückblick als Erzählung, Ausklingen, Abspann,
-danach von selbst `discord leave` (schließt auch das Spielerfenster; ohne Discord `open_players close`), sobald der
-letzte Text zu Ende gespielt ist (`table_state` `last_line` mit `done`); danach Kanon, Session, Nachbesprechung.
+danach von selbst `discord leave` (schließt auch das Spielerfenster; in der Spieler-App `companion close`, am Tisch
+`open_players close`), sobald der letzte Text zu Ende gespielt ist (`table_state` `last_line` mit `done`); danach Kanon,
+Session, Nachbesprechung.

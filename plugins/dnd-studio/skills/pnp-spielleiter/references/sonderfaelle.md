@@ -52,9 +52,10 @@ mit `map` lesen: dort stehen seine Marker und der Nebel, so überschreibst du ni
 - Ältere Kampagnen haben die Dateien ihrer Klänge noch in den Notizen statt unter `sounds`.
 - Ein Werkzeug läuft in den Timeout: Zustand mit `table_state` (und `log`) prüfen, statt blind zu wiederholen; oft ist
   die Zeile trotzdem gelaufen.
-- Die GPU wird woanders gebraucht oder der Mensch sagt „Stop“: sofort aufhören, Bot mit `leave` wegschicken, Stand
-  (Szene, letzter Zug) kurz notieren.
-- Die App stürzt ab oder wird neu gestartet: `open_players`, `discord join` (bei Räumen nach Orten danach `move`), dann
+- Die GPU wird woanders gebraucht oder der Mensch sagt „Stop“: sofort aufhören, Bot mit `leave` wegschicken
+  (Spieler-App: `companion close`), Stand (Szene, letzter Zug) kurz notieren.
+- Die App stürzt ab oder wird neu gestartet: `open_players`, `discord join` (bei Räumen nach Orten danach `move`).
+  Spielt ihr in der Spieler-App, stattdessen `companion status`, und `companion open` nur, wenn sie zu ist. Dann
   prüfen, was `table_state` noch weiß (Werte, Gegner, Szene, Karte), und setzen, was fehlt, bevor der Erzähler mit „Ich
   bin zurück“ und einem Satz zum Stand weitermacht. Den Stand dafür laufend im Kopf oder im Kanon halten.
 - Ein NPC klingt falsch (zu jung, zu alt, falsches Geschlecht): in einer Pause `set_voice` mit `from: "description"` und

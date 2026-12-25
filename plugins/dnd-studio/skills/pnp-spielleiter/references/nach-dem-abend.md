@@ -19,10 +19,10 @@ und sie nicht weiterwollen. Ohne Rückblick und Ausklingen endet ein Abend abrup
 3. **Nach dem Abspann von selbst aufräumen,** ohne dass jemand „wir sind fertig, geh jetzt“ sagen muss: Ist der
    Abspann durchgelaufen und der letzte Text zu Ende gespielt (`table_state` zeigt unter `last_line` `done`), Musik aus
    (`play_sound stop`), dann `discord leave`: Es wartet selbst höchstens eine Minute auf Zeilen, die noch spielen, holt
-   alle aus Neben- und Ortsräumen zurück, löscht die Räume des Bots und schließt das Spielerfenster. Ohne Discord
-   `open_players` mit `close: true`. Vorher nichts leeren und nichts schließen, sonst wird der letzte Text
-   abgeschnitten. Ein Spielerfenster, das offen bleibt, hält den Tisch offen: Stimme und Diktat bleiben auf der
-   Grafikkarte, auch wenn danach Kampagnen gebaut werden.
+   alle aus Neben- und Ortsräumen zurück, löscht die Räume des Bots und schließt das Spielerfenster. In der
+   Spieler-App `companion` mit `close`, es wartet und schließt ebenso. Am Tisch `open_players` mit `close: true`. Vorher
+   nichts leeren und nichts schließen, sonst wird der letzte Text abgeschnitten. Ein Spielerfenster, das offen bleibt,
+   hält den Tisch offen: Stimme und Diktat bleiben auf der Grafikkarte, auch wenn danach Kampagnen gebaut werden.
 
 ## Danach, ohne Spieler
 
@@ -37,7 +37,11 @@ und sie nicht weiterwollen. Ohne Rückblick und Ausklingen endet ein Abend abrup
    schreiben, eine Hilfe für Menschen am Studio, nicht für dich, und hält das Studio minutenlang auf. Bei einer Kampagne
    danach `campaign set` mit `threads` (die nach heute offenen Fäden; die Liste wird ersetzt, was fehlt, gilt als
    gelöst) und `party_at` (wo der nächste Abend beginnt).
-3. **Nachbesprechung mit dem Menschen,** nach jedem Abend, mit ihm oder wer sonst mit dir arbeitet: Was lief gut, was
+3. **Bleibendes in die Bögen,** wenn die Helden `sheet_data` haben: ein neuer Höchstwert, ein gelernter Rang, neue
+   Ausrüstung, eine Narbe. Erst den Helden mit `party` lesen, dann `party set` mit dem **ganzen** `sheet_data` samt der
+   Änderung: Es wird ersetzt, was fehlt, ist weg. Nicht hinein gehört, was nur heute galt (Ausdauer 7 von 22, müde); bei
+   Leisten ist `value` immer der Höchstwert.
+4. **Nachbesprechung mit dem Menschen,** nach jedem Abend, mit ihm oder wer sonst mit dir arbeitet: Was lief gut, was
    war seltsam, wo hast du gestockt, was hat eine Szene, ein NPC, ein Wurf, ein Klang nicht getragen? Erst deine eigene
    Liste (die Zwischenrufe des Abends und was dir im `log` auffällt: lange Pausen, Wiederholungen, vergessene Klänge,
    Widersprüche), dann fragen, was ihm aufgefallen ist. Gemeinsam entscheiden, was eine Regel wird, und sie erst nach

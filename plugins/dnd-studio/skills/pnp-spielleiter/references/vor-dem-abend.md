@@ -29,6 +29,8 @@ Gehört zu Skill `pnp-spielleiter`, Abschnitt 1. Lesen, wenn du einen Abend vorb
 
 ## Tisch aufbauen
 
+- **Wie spielt ihr?** Einmal fragen: am Tisch, über Discord oder in der Spieler-App. Alle auf dieselbe Art.
+- **Spieler-App:** `companion open` statt `discord join`, Ablauf in `references/spieler-app.md`.
 - **Spielerfenster:** `open_players`, sobald der Mensch will, dass du leitest. Es öffnet sich zum Teilen des Bildschirms
   oder für den zweiten Monitor und spielt die Stimme ohne Klick; ist es offen, kommt es nach vorn.
 - **Online:** `discord join`. Scheitert es, nennt die Antwort, was fehlt (`missing: ["token"]` → Token im Studio
@@ -41,9 +43,9 @@ Gehört zu Skill `pnp-spielleiter`, Abschnitt 1. Lesen, wenn du einen Abend vorb
   Discord gibt es Knöpfe nur für Helden, deren Spieler im Sprachkanal sind („Brór (Marvin): reden“); wer noch keinen
   Helden hat, sieht die freien grau („Tobi: wählen“), ein Druck verknüpft ihn. Frei ist auch ein Held, dessen Spieler
   nicht im Kanal ist. Die Knöpfe folgen, wenn jemand kommt oder geht.
-- **Wer heute spielt:** Das Fenster zeigt nur die Helden der Runde. Mit Discord sind das von selbst die im Kanal; sonst,
-  oder wenn es nicht stimmt, nach „Wer spielt?“ `party playing` mit `heroes` (`[]` heißt alle). Der Mensch schaltet es
-  im Studio unter „Spielt heute“.
+- **Wer heute spielt:** Das Fenster zeigt nur die Helden der Runde. Mit Discord sind das von selbst die im Kanal, in der
+  Spieler-App alle, die seit `open` verbunden waren; sonst, oder wenn es nicht stimmt, nach „Wer spielt?“
+  `party playing` mit `heroes` (`[]` heißt alle). Der Mensch schaltet es im Studio unter „Spielt heute“.
 - **Push-to-Talk** (aus, außer für einen Abend eingeschaltet): Wollen die Spieler ohne Knopf reden, `discord` mit
   `push_to_talk: true`. Wer redet, hält Discords eigene Push-to-Talk-Taste; der Bot beendet den Zug, wenn alle Tasten
   los sind. Dann gibt es kein `partial`. Ein offenes Mikro mit Rufwort gibt es nicht. Die Begrüßung nimmt die Fassung
