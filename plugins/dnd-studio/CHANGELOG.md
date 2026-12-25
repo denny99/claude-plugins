@@ -1,3 +1,9 @@
+## [dnd-studio-v1.4.0](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.3...dnd-studio-v1.4.0) (2026-12-25)
+
+### Features
+
+* **dnd-studio:** the game master leads evenings in the players' app ([8b5dbab](https://github.com/denny99/claude-plugins/commit/8b5dbaba1e7728e9b7b1f9d0cb5377300dbc7547))
+
 ## [dnd-studio-v1.3.3](https://github.com/denny99/claude-plugins/compare/dnd-studio-v1.3.2...dnd-studio-v1.3.3) (2026-12-17)
 
 ### Bug Fixes
